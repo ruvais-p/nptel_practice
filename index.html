@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Distributed Systems</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Advanced Distributed Systems</h1>
+            <div class="header-controls">
+                <div class="score-display">
+                    Score: <span id="score">0</span> / <span id="total">0</span>
+                </div>
+                <button id="restartBtn" class="restart-btn">Restart</button>
+            </div>
+        </header>
+
+        <div class="progress-bar">
+            <div id="progress" class="progress-fill"></div>
+        </div>
+
+        <main id="quizContainer">
+            <div class="question-card">
+                <div class="question-number">Question <span id="questionNumber">1</span></div>
+                <h2 id="questionText" class="question-text"></h2>
+                <div id="optionsContainer" class="options-container"></div>
+                <button id="nextBtn" class="next-btn" style="display: none;">Next Question</button>
+            </div>
+        </main>
+
+        <div id="resultsContainer" class="results-container" style="display: none;">
+            <h2>Quiz Complete!</h2>
+            <div class="final-score">
+                <p>Your Final Score</p>
+                <div class="score-big"><span id="finalScore">0</span> / <span id="finalTotal">0</span></div>
+                <div class="percentage"><span id="percentage">0</span>%</div>
+            </div>
+            <button id="restartBtnFinal" class="restart-btn-large">Start New Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

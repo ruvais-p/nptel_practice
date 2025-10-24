@@ -1,0 +1,1204 @@
+[
+  {
+    "question": "In a rumor mongering algorithm, there is a/an ____ relationship between the traffic and the residue.",
+    "options": {
+      "a": "exponential",
+      "b": "logarithmic",
+      "c": "linear",
+      "d": "quadratic"
+    },
+    "answer": "exponential"
+  },
+  {
+    "question": "Which of the following statements is/are correct regarding the rumor mongering protocol?\n\nS1: There is a chance that updates might not reach a node\nS2: It has a built-in termination protocol.",
+    "options": {
+      "a": "S1 is true and S2 is true",
+      "b": "S1 is true and S2 is false",
+      "c": "S1 is false and S2 is true",
+      "d": "S1 is false and S2 is false"
+    },
+    "answer": "S1 is true and S2 is true"
+  },
+  {
+    "question": "In the anti-entropy algorithm, if the number of infected nodes in the system is high, then a________ based algorithm is preferred.",
+    "options": {
+      "a": "push",
+      "b": "pull",
+      "c": "push-pull",
+      "d": "pull-push"
+    },
+    "answer": "pull"
+  },
+  {
+    "question": "In an epidemic protocol, a/an ____ node has not received the update.",
+    "options": {
+      "a": "infective",
+      "b": "removed",
+      "c": "injured",
+      "d": "susceptible"
+    },
+    "answer": "susceptible"
+  },
+  {
+    "question": "Assume an anti-entropy algorithm that distributes an update across ‘n’ nodes. Any node can contact any other node. How much time does this take (approximately, asymptotically)?",
+    "options": {
+      "a": "O(n)",
+      "b": "O(log(n))",
+      "c": "O(n2)",
+      "d": "O(n3)"
+    },
+    "answer": "O(log(n))"
+  },
+  {
+    "question": "Consider the following statements.\n\nS1: In Napster, a client can provide fake details such as IP addresses.\nS2: In Napster, the main coordination entity handles incoming connections from peers.",
+    "options": {
+      "a": "S1 is true and S2 is true",
+      "b": "S1 is true and S2 is false",
+      "c": "S1 is false and S2 is true",
+      "d": "S1 is false and S2 is false"
+    },
+    "answer": "S1 is false and S2 is false"
+  },
+  {
+    "question": "In Gnutella, the ____ entity manages connections with other Gnutella peers.",
+    "options": {
+      "a": "Connection handler",
+      "b": "Co-ordination instance",
+      "c": "Download instance",
+      "d": "Upload instance"
+    },
+    "answer": "Connection handler"
+  },
+  {
+    "question": "The co-ordination instance in Gnutella sends the ____ message back to the original client after updating the local database with information about remote peers.",
+    "options": {
+      "a": "ping",
+      "b": "pong",
+      "c": "search",
+      "d": "client push"
+    },
+    "answer": "pong"
+  },
+  {
+    "question": "In Napster, a client connects to a/the ____ broker.",
+    "options": {
+      "a": "Least busy",
+      "b": "Geographically nearest",
+      "c": "Popular",
+      "d": "Random"
+    },
+    "answer": "Least busy"
+  },
+  {
+    "question": "Which of the following statements is/are incorrect?",
+    "options": {
+      "a": "Gnutella is resilient to network partitions.",
+      "b": "Napster ensures load balancing by finding the best broker.",
+      "c": "Gnutella is scalable due to its distributed architecture.",
+      "d": "None of the options"
+    },
+    "answer": "Gnutella is scalable due to its distributed architecture."
+  },
+  {
+    "question": "Consider the following statements regarding distributed hash tables (DHTs).\n\nS1: DHTs provide immunity against node failures due to the usage of extensive data replication.\nS2: DHTs utilizes a dedicated central server to scale with the number of users.",
+    "options": {
+      "a": "S1 is true, S2 is false",
+      "b": "S1 is true, S2 is true",
+      "c": "S1 is false, S2 is false",
+      "d": "S1 is false, S2 is true"
+    },
+    "answer": "S1 is true, S2 is false"
+  },
+  {
+    "question": "The configuration parameter b in the Pastry network affects:",
+    "options": {
+      "a": "The number of non-empty entries in the routing table only.",
+      "b": "The number of hops required only.",
+      "c": "The number of non-empty entries in the routing table AND the number of required hops.",
+      "d": "None of the options."
+    },
+    "answer": "The number of non-empty entries in the routing table AND the number of required hops."
+  },
+  {
+    "question": "While routing a request in Pastry, if the hash of the key (K) is in the range of the node's leaf set (L), then ________.",
+    "options": {
+      "a": "forward K to Li such that |K - Li| is minimal.",
+      "b": "forward K to Li such that |K - Li| is maximal.",
+      "c": "forward K to Li such that |K - Li| is negative.",
+      "d": "forward K to any random Li."
+    },
+    "answer": "forward K to Li such that |K - Li| is minimal."
+  },
+  {
+    "question": "Which of the following is/are the design goals of Freenet?",
+    "options": {
+      "a": "Anonymity",
+      "b": "Deniability",
+      "c": "Reliability",
+      "d": "All the options."
+    },
+    "answer": "All the options."
+  },
+  {
+    "question": "In Freenet, if the insertion of a file leads to a hash collision, then _______.",
+    "options": {
+      "a": "it drops the file.",
+      "b": "it passes data back to the upstream requester.",
+      "c": "it passes data to its neighbors.",
+      "d": "it sends data to a subset of nodes from its neighbors."
+    },
+    "answer": "it passes data back to the upstream requester."
+  },
+  {
+    "question": "Consider the following statements regarding Freenet.\n\nS1: Information about newly inserted files takes a considerable amount of time to spread across nodes.\nS2: Newly inserted files are placed on nodes with similar keys.",
+    "options": {
+      "a": "S1 is true, S2 is false",
+      "b": "S1 is true, S2 is true",
+      "c": "S1 is false, S2 is false",
+      "d": "S1 is false, S2 is true"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "In the pre-routing mechanism, a message is encrypted with the _________.",
+    "options": {
+      "a": "last node’s private key",
+      "b": "successive node’s public key",
+      "c": "sender's public key",
+      "d": "sender's private key"
+    },
+    "answer": "successive node’s public key"
+  },
+  {
+    "question": "If a requester receives a Reply.Restart message from downstream nodes in Freenet, then _______.",
+    "options": {
+      "a": "It extends its timer.",
+      "b": "It shortens its timer.",
+      "c": "It infers failure.",
+      "d": "It resends the request."
+    },
+    "answer": "It extends its timer."
+  },
+  {
+    "question": "Which of the following statements is (are) correct regarding the TTL (time-to-live) field in Freenet?",
+    "options": {
+      "a": "To reduce the network load, the TTL field can be dynamically decreased.",
+      "b": "Nodes consider the TTL field while deciding the next request to process.",
+      "c": "The TTL field is decremented at every hop",
+      "d": "All the options"
+    },
+    "answer": "All the options"
+  },
+  {
+    "question": "Which of the following entities is (are) part of the structure of a Pastry node?",
+    "options": {
+      "a": "A routing table",
+      "b": "A neighborhood Table",
+      "c": "A leaf set",
+      "d": "All of the options"
+    },
+    "answer": "All of the options"
+  },
+
+  {
+    "question": "A _______ maintains a list of peers that contain the different pieces of a file in a BitTorrent network.",
+    "options": {
+      "a": "torrent table",
+      "b": "tracker",
+      "c": "swarm",
+      "d": "None of the options"
+    },
+    "answer": "tracker"
+  },
+  {
+    "question": "Which of the following strategies is employed by the BitTorrent protocol, while downloading a file? [Choose the most appropriate answer]",
+    "options": {
+      "a": "A sender will preferentially send data to the nodes that are alive in the network for a longer duration of time.",
+      "b": "A sender prioritizes traffic for those nodes whose network bandwidth is higher.",
+      "c": "A sender will preferentially send data to the nodes that have sent it data in the past.",
+      "d": "All of the options."
+    },
+    "answer": "A sender will preferentially send data to the nodes that have sent it data in the past."
+  },
+  {
+    "question": "Consider the following statements about the Chord DHT.\n\nS1: It is not fully distributed.\nS2: It is based on the consistent hashing technique.",
+    "options": {
+      "a": "S1 is correct, S2 is incorrect.",
+      "b": "S1 is incorrect, S2 is correct.",
+      "c": "Both S1 and S2 are correct.",
+      "d": "Both S1 and S2 are incorrect."
+    },
+    "answer": "S1 is incorrect, S2 is correct."
+  },
+  {
+    "question": "In general, the path length in the Chord DHT _______ with the number of nodes.",
+    "options": {
+      "a": "grows",
+      "b": "shrinks",
+      "c": "remains the same",
+      "d": "may grow or shrink"
+    },
+    "answer": "grows"
+  },
+  {
+    "question": "Which of the following tasks is performed by Chord when a node n joins the network? [Choose the most appropriate answer]",
+    "options": {
+      "a": "Initialize the predecessor and fingers of node n.",
+      "b": "Update the fingers and predecessors of existing nodes to reflect the addition of n.",
+      "c": "Notify the higher layer software so that it can transfer states (e.g., values) associated with keys that the node is now responsible for.",
+      "d": "All of the options"
+    },
+    "answer": "All of the options"
+  },
+  {
+    "question": "A Chord node requires information about at least ____ other nodes for efficient routing in an N-node system.",
+    "options": {
+      "a": "O(N)",
+      "b": "O(N/2)",
+      "c": "O(log(N))",
+      "d": "O(log(N)2)"
+    },
+    "answer": "O(log(N))"
+  },
+  {
+    "question": "If a and b are two events and Va and Vb represent the corresponding vector times of these events (using a vector clock), what can be said about the relation between a and b when (Va ≰ Vb) ∧ (Va ≱ Vb)?",
+    "options": {
+      "a": "a happens before b (a → b)",
+      "b": "b happened before a (b → a)",
+      "c": "a and b are concurrent (a ⋈ b)",
+      "d": "There is no explicit relation."
+    },
+    "answer": "a and b are concurrent (a ⋈ b)"
+  },
+  {
+    "question": "In the happens-before-relationship scheme, when process j receives an event a from process i, the clock is updated to _______, where τj and τi are the clocks of process j and i, respectively.",
+    "options": {
+      "a": "τj = max(τj + τi (a)) + 1",
+      "b": "τj = τj + 1",
+      "c": "τj = τi (a)",
+      "d": "τj = τi (a) + 1"
+    },
+    "answer": "τj = max(τj + τi (a)) + 1"
+  },
+  {
+    "question": "Assume that the sender sends a request to a receiver at its local time (t=10), the receiver receives the request at its local time (t=20) and sends a reply at its local time (t=25). The sender receives the reply at its local time (t = 15). Using Cristian’s algorithm, the drift is __ units.",
+    "options": {
+      "a": "10 units.",
+      "b": "5 units.",
+      "c": "15 units",
+      "d": "20 units"
+    },
+    "answer": "10 units."
+  },
+  {
+    "question": "What is a server in the BitTorrent network that hosts a new file and distributes its torrent descriptor file called?",
+    "options": {
+      "a": "Leecher",
+      "b": "Peer",
+      "c": "Seeder",
+      "d": "Tracker"
+    },
+    "answer": "Seeder"
+  },
+
+  {
+    "question": "Consider the following statements regarding the Chang-Roberts algorithm:\n\nS1: The number of nodes taking part in the leader election is known a priori.\nS2: Each node is uniquely numbered.",
+    "options": {
+      "a": "Both S1 and S2 are true.",
+      "b": "S1 is true, but S2 is false.",
+      "c": "S1 is false, but S2 is true.",
+      "d": "S1 and S2 are both false."
+    },
+    "answer": "S1 is false, but S2 is true."
+  },
+  {
+    "question": "In the Chang-Robert's leader election algorithm, if node p with state find, receives a message q from its neighbor such that if _______, then it changes the state to lost.",
+    "options": {
+      "a": "q = p",
+      "b": "q > p",
+      "c": "q < p",
+      "d": "All the options"
+    },
+    "answer": "q < p"
+  },
+  {
+    "question": "In the Chang-Robert's algorithm, the message of the leader will propagate across ____ nodes in the ring.",
+    "options": {
+      "a": "log(n)",
+      "b": "n",
+      "c": "n-k",
+      "d": "sqrt(n)"
+    },
+    "answer": "n"
+  },
+  {
+    "question": "In the optimized leader election algorithm with time complexity O(n (log n)), if a node receives (probe, j, k, d) from left such that j < id and d = 2k, then send _____.",
+    "options": {
+      "a": "(probe, j, k, d+1) to right",
+      "b": "(probe, j, k+1, d) to right",
+      "c": "(reply, j, k) to left",
+      "d": "(reply, j, k+1) to right"
+    },
+    "answer": "(reply, j, k) to left"
+  },
+  {
+    "question": "In a tree-based leader election mechanism, at most _______ messages are sent on every edge.",
+    "options": {
+      "a": "Two",
+      "b": "Four",
+      "c": "Eight",
+      "d": "One"
+    },
+    "answer": "Four"
+  },
+  {
+    "question": "In the Ricart-Agarwala algorithm, a process replies to all pending requests after it _______ the lock.",
+    "options": {
+      "a": "releases",
+      "b": "requests",
+      "c": "acquires",
+      "d": "acknowledges"
+    },
+    "answer": "releases"
+  },
+  {
+    "question": "In the Maekawa’s algorithm, when a process Pj receives a relinquish message from process Pk, it signifies that _________.",
+    "options": {
+      "a": "Pk has a low priority.",
+      "b": "Pk has released the lock.",
+      "c": "Pk has received a failed message.",
+      "d": "Pk has not yet acquired the lock."
+    },
+    "answer": "Pk has received a failed message."
+  },
+  {
+    "question": "In the Suzuki-Kasami algorithm, process Pj sends the token to Pi, if ______.",
+    "options": {
+      "a": "seqi[j] = C[i] + 1",
+      "b": "seqj[i] = C[j] + 1",
+      "c": "seqi[j] = C[j] + 1",
+      "d": "seqj[i] = C[i] + 1"
+    },
+    "answer": "seqj[i] = C[i] + 1"
+  },
+  {
+    "question": "In the Raymond’s tree algorithm, the token is with the ___ of the tree.",
+    "options": {
+      "a": "one of the internal node",
+      "b": "one of the leaf node",
+      "c": "root",
+      "d": "random node"
+    },
+    "answer": "root"
+  },
+  {
+    "question": "Which of the following statements are correct regarding the Raymond’s tree algorithm?\n\nS1: Circular wait cannot occur because all the nodes wait on the node that holds the token.\nS2: Messages can get lost because all the time a token is held by the root node of the tree.",
+    "options": {
+      "a": "S1 is false and S2 is true.",
+      "b": "S1 is true and S2 is false.",
+      "c": "S1 is true and S2 is true.",
+      "d": "S1 is false and S2 is false."
+    },
+    "answer": "S1 is true and S2 is false."
+  },
+  {
+    "question": "Consider the following statements regarding the minimum spanning tree (MST):\n\nS1: If each edge of the graph has a unique weight, then the MST is unique.\nS2: If F is a fragment and e is the least weight outgoing edge, then F ∪ e is also a fragment.",
+    "options": {
+      "a": "Both S1 and S2 are true.",
+      "b": "S1 is true, but S2 is false.",
+      "c": "S1 is false, but S2 is true.",
+      "d": "S1 and S2 are both false."
+    },
+    "answer": "Both S1 and S2 are true."
+  },
+  {
+    "question": "In the Gallager Humblet Spira (GHS) algorithm, a fragment joins another fragment by identifying its ______ weight ______ edge.",
+    "options": {
+      "a": "least, incoming",
+      "b": "highest, incoming",
+      "c": "highest, outgoing",
+      "d": "least, outgoing"
+    },
+    "answer": "least, outgoing"
+  },
+  {
+    "question": "When combining two fragments F1 and F2, all the nodes in F1 take on the name and level of F2 if __________.",
+    "options": {
+      "a": "level(F1) < level(F2)",
+      "b": "level(F1) > level(F2)",
+      "c": "level(F1) = level(F2)",
+      "d": "All the options"
+    },
+    "answer": "level(F1) < level(F2)"
+  },
+  {
+    "question": "If a node p receives a < test, level’, name’ > message from node q such that name(p) = name’ and status[q] = basic, then status[q] is set to ____.",
+    "options": {
+      "a": "basic",
+      "b": "reject",
+      "c": "branch",
+      "d": "previous value"
+    },
+    "answer": "reject"
+  },
+  {
+    "question": "In the GHS algorithm, at every level, a node receives ___ messages.",
+    "options": {
+      "a": "3",
+      "b": "1",
+      "c": "2",
+      "d": "5"
+    },
+    "answer": "2"
+  },
+  {
+    "question": "A/An _______ run in the FLP result is the one where at most one process is faulty and every message is eventually delivered. The value that is ultimately decided must have been proposed by some process.",
+    "options": {
+      "a": "admissible",
+      "b": "deciding",
+      "c": "strong",
+      "d": "weak"
+    },
+    "answer": "admissible"
+  },
+  {
+    "question": "Consider the following statements regarding a partially correct consensus protocol:\n\nS1: No accessible configuration has more than one decision value.\nS2: None of the accessible configurations have a value that is either 0 or 1.",
+    "options": {
+      "a": "Both S1 and S2 are true.",
+      "b": "S1 is true, but S2 is false.",
+      "c": "S1 is false, but S2 is true.",
+      "d": "S1 and S2 are both false."
+    },
+    "answer": "S1 is true, but S2 is false."
+  },
+  {
+    "question": "What does the FLP result propose (primarily)?",
+    "options": {
+      "a": "Impossibility of distributed consensus with multiple faulty process.",
+      "b": "Impossibility of distributed consensus with a single faulty process.",
+      "c": "Possibility of consensus even with one faulty process.",
+      "d": "Possibility of distributed consensus with multiple faulty process."
+    },
+    "answer": "Impossibility of distributed consensus with a single faulty process."
+  },
+  {
+    "question": "Which of the following is true according to the proof of the FLP result?",
+    "options": {
+      "a": "A bivalent initial configuration always exists",
+      "b": "A univalent initial configuration always exists",
+      "c": "A bivalent initial configuration sometimes exists",
+      "d": "None of the options."
+    },
+    "answer": "A bivalent initial configuration always exists"
+  },
+  {
+    "question": "Which of the following is not a property of the asynchronous model used in the FLP result?",
+    "options": {
+      "a": "There is no upper bound on the amount of time a process might take to receive, process, and reply to an incoming message.",
+      "b": "The links can be assumed to be reliable.",
+      "c": "The processors fail according to the fail-stop model.",
+      "d": "The computation can be divided into synchronous rounds."
+    },
+    "answer": "The computation can be divided into synchronous rounds."
+  },
+  {
+    "question": "Which of the following is a server state in the Raft Cluster?",
+    "options": {
+      "a": "Follower",
+      "b": "Candidate",
+      "c": "Leader",
+      "d": "All the options"
+    },
+    "answer": "All the options"
+  },
+  {
+    "question": "If a server with a lower term number sends a message to a server with a higher term number, the latter _______.",
+    "options": {
+      "a": "accepts and responds to the message",
+      "b": "rejects the message",
+      "c": "degrades its term number to the smaller value",
+      "d": "becomes a follower and responds to the message"
+    },
+    "answer": "rejects the message"
+  },
+  {
+    "question": "Consider the following steps in the leader election process for the Raft protocol:\n\n1. A periodic heartbeat message is not received for a pre-specified duration.\n2. Every server starts in the follower state.\n3. The server transitions to the candidate state.\n4. The process of electing a new leader starts.\n\nWhich of the following is the correct ordering of these steps?",
+    "options": {
+      "a": "2, 3, 1, 4",
+      "b": "1, 2, 3, 4",
+      "c": "2, 1, 4, 3",
+      "d": "4, 2, 3, 1"
+    },
+    "answer": "2, 1, 4, 3"
+  },
+  {
+    "question": "Consider the following statements regarding the Raft consensus protocol:\n\nS1: A leader can win an election even if its log does not contain all committed entries.\nS2: The candidate’s log should at least be as up to date as the log of the voter.",
+    "options": {
+      "a": "Both S1 and S2 are true.",
+      "b": "S1 is true, but S2 is false.",
+      "c": "S1 is false, but S2 is true.",
+      "d": "S1 and S2 are both false."
+    },
+    "answer": "S1 is false, but S2 is true."
+  },
+  {
+    "question": "What happens if a leader finds out about another leader or a server with a higher term id in the Raft Cluster?",
+    "options": {
+      "a": "Former leader becomes a follower.",
+      "b": "Former leader becomes a candidate.",
+      "c": "Former leader stays the leader and the latter one becomes a follower.",
+      "d": "The latter leader becomes a candidate."
+    },
+    "answer": "Former leader becomes a follower."
+  },
+  {
+    "question": "What happens if no leader is elected during the Raft leader election process?",
+    "options": {
+      "a": "Each candidate times out and starts a new election.",
+      "b": "The old leader continues to be the leader.",
+      "c": "Only the old leader starts a new election.",
+      "d": "Only the followers start a new election"
+    },
+    "answer": "Each candidate times out and starts a new election."
+  },
+  {
+    "question": "Consider the following statements regarding the Raft consensus protocol:\n\nS1: Raft forces followers to replicate the leader’s logs.\nS2: If two entries in different logs have the same index and term, they store the same command.",
+    "options": {
+      "a": "Both S1 and S2 are true.",
+      "b": "S1 is true, but S2 is false.",
+      "c": "S1 is false, but S2 is true.",
+      "d": "S1 and S2 are both false."
+    },
+    "answer": "Both S1 and S2 are true."
+  },
+  {
+    "question": "If a proposal (n, v) is chosen, then every proposal with a number _____ than n that is chosen, has value v.",
+    "options": {
+      "a": "lesser",
+      "b": "greater",
+      "c": "equal",
+      "d": "None of the options"
+    },
+    "answer": "greater"
+  },
+  {
+    "question": "Consider the following statements regarding the safety and liveness properties of concurrent systems:\n\nS1: The safety property states that something wrong might happen.\nS2: The liveness property states that something good will always happen",
+    "options": {
+      "a": "Both S1 and S2 are true.",
+      "b": "S1 is true, but S2 is false.",
+      "c": "S1 is false, but S2 is true.",
+      "d": "S1 and S2 are both false."
+    },
+    "answer": "S1 is false, but S2 is true."
+  },
+  {
+    "question": "Which of the following statements is correct regarding Paxos?",
+    "options": {
+      "a": "A node can be a proposer and acceptor at the same time.",
+      "b": "A node can only be either a proposer or an acceptor at the same time.",
+      "c": "A proposer contains a set of nodes that join the consensus protocol and learn the accepted value.",
+      "d": "An acceptor contains a set of nodes that propose a value."
+    },
+    "answer": "A node can be a proposer and acceptor at the same time."
+  },
+  {
+    "question": "Which of the following statements are correct regarding the Byzantine Generals Problem?\n\nS1. When a process has a fault, it always lets other processes know about it.\nS2. For a “Byzantine failed” node, all kinds of malicious behavior are acceptable.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "What is the minimum number of generals required in a Byzantine agreement algorithm when there are 5 traitors?",
+    "options": {
+      "a": "11",
+      "b": "15",
+      "c": "16",
+      "d": "20"
+    },
+    "answer": "16"
+  },
+  {
+    "question": "At each step of the Byzantine agreement algorithm, each general computes a/an ________ of the values.",
+    "options": {
+      "a": "majority",
+      "b": "average",
+      "c": "max",
+      "d": "min"
+    },
+    "answer": "majority"
+  },
+  {
+    "question": "In the step OM(m-1) of the Byzantine agreement algorithm, general i receives ________ values (where m is greater than 0 and n is the total number of generals)?",
+    "options": {
+      "a": "n",
+      "b": "n - 1",
+      "c": "n - 2",
+      "d": "n + 1"
+    },
+    "answer": "n - 2"
+  },
+  {
+    "question": "Which of the following statements are correct regarding the conditions of the Byzantine Generals Problem?\n\nS1. IC1: Not all loyal lieutenant generals obey the same order.\nS2. IC2: If the commander is loyal, every loyal general obeys the order that the commander issues.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "Which statement is true regarding the commonly used semantics of one-to-one communication?\n\nS1. Between the client and server, messages cannot get lost.\nS2. Two commonly used semantics that servers typically provide are At-least-once and At-most-once semantics.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "Which of the following statements are correct?\n\nS1. To tolerate k fail-stop failures, we need k+1 processes.\nS2. If processes produce arbitrary outputs, we need k+1 processes where there are k failures.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is false"
+  },
+  {
+    "question": "Which of the following statements are correct regarding virtually synchronous multicast (Let us say that view V changes to view V*)?\n\nS1. If a message m is sent to view V before the view change, then either all processes in (V ∩ V*) receive m, or none do.\nS2. A message sent to view V can be delivered only to processes in V, and not to successive views.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is true"
+  },
+  {
+    "question": "Which of the following statements are correct regarding 2-Phase Commit?\n\nS1. In Phase 1a, the coordinator sends a vote-request message to all participants.\nS2. In Phase 1b, each participant returns either Vote-commit, Vote-abort, or None-of-All.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is false"
+  },
+  {
+    "question": "In 3-Phase Commit, after the Coordinator has collected all the votes, it sends a ________ message if all the votes contain the message.",
+    "options": {
+      "a": "Prepare-commit",
+      "b": "Ready-commit",
+      "c": "Global-abort",
+      "d": "Global-commit"
+    },
+    "answer": "Prepare-commit"
+  },
+  {
+    "question": "Which of the following statements are correct regarding BitTorrent?\n\nS1. A BitTorrent client can simultaneously download the different pieces from different hosts.\nS2. Each file has a dedicated torrent file.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is true"
+  },
+  {
+    "question": "In BitTorrent, a ________ has a list of peers in entire network.",
+    "options": {
+      "a": "tracker",
+      "b": "seeder",
+      "c": "descriptor file",
+      "d": "uploader"
+    },
+    "answer": "tracker"
+  },
+  {
+    "question": "Which of the following statements are correct regarding BitTorrent?\n\nS1. BitTorrent guarantees anonymity and user authentication.\nS2. Mainline DHT is the largest DHT in the world with 10 million to 25 million connected computers.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "Coda File System extends the ___________, to provide more fault tolerance.",
+    "options": {
+      "a": "Andrew File System (AFS)",
+      "b": "Google File System (GFS)",
+      "c": "XFS",
+      "d": "ext4"
+    },
+    "answer": "Andrew File System (AFS)"
+  },
+  {
+    "question": "In AFS, a file cached in the client is written back to the server when _____________.",
+    "options": {
+      "a": "All read and write operations for the file are done",
+      "b": "the file is opened",
+      "c": "the file is closed",
+      "d": "the multiple clients are writing at the same time"
+    },
+    "answer": "the file is closed"
+  },
+  {
+    "question": "Which of the following statements are correct regarding Coda File System?\n\nS1. It uses the AFS caching mechanism as the baseline, which caches entire files in their disks.\nS2. It allows disconnected operation and tolerates server failures by having replicas.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is true"
+  },
+  {
+    "question": "Which of the following conflicts cannot be resolved by Coda automatically?",
+    "options": {
+      "a": "Update/update conflict",
+      "b": "Remove/update conflict",
+      "c": "Name/name conflict",
+      "d": "All the options"
+    },
+    "answer": "All the options"
+  },
+  {
+    "question": "In Coda File System, the client cache manager, named ________, keeps track of the subset of the VSG that is accessible.",
+    "options": {
+      "a": "AVSG",
+      "b": "preferred server",
+      "c": "Coda",
+      "d": "Venus"
+    },
+    "answer": "Venus"
+  },
+  {
+    "question": "During network partitions, the Coda filesystem handles client operations by __________.",
+    "options": {
+      "a": "allowing only read-only operations",
+      "b": "blocking every operation",
+      "c": "allowing clients to continue working with cached data",
+      "d": "queueing operations until the network is restored"
+    },
+    "answer": "allowing clients to continue working with cached data"
+  },
+  {
+    "question": "In the Coda File System, _________ is a set of server with replicas of a volume.",
+    "options": {
+      "a": "Venus",
+      "b": "preferred server",
+      "c": "Coda",
+      "d": "VSG"
+    },
+    "answer": "VSG"
+  },
+  {
+    "question": "Which of the following statements are correct regarding Dynamo?\n\nS1. Dynamo is a highly available Key-Value Store.\nS2. Dynamo achieves decentralization by employing a peer-to-peer network where each node participates equally in data storage and retrieval.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is true"
+  },
+  {
+    "question": "Which ACID property is not provided by Dynamo?",
+    "options": {
+      "a": "Atomicity",
+      "b": "Isolation",
+      "c": "Consistency",
+      "d": "Durablity"
+    },
+    "answer": "Consistency"
+  },
+  {
+    "question": "Which of the following is a key principle of Dynamo?",
+    "options": {
+      "a": "Incremental Scalability: Should be able to scale one node at a time.",
+      "b": "Symmetry: Every node should have the same responsibility.",
+      "c": "Decentralization: Peer to peer system.",
+      "d": "All of them"
+    },
+    "answer": "All of them"
+  },
+  {
+    "question": "Which of the following statements are correct regarding Dynamo?\n\nS1. Reads need to be very fast. Writes can be slow.\nS2. The system should not lose a write request.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "Which of the following statements are correct regarding Dynamo?\n\nS1. Failure detection is done by gossip style protocols.\nS2. It uses versioning for put operations with scalar clocks.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is false"
+  },
+  {
+    "question": "Which of the following statements are true regarding Google’s page rank algorithm?\n\nS1. The page rank of an unpopular page is expected to be high.\nS2. The page rank of a page is determined by the page rank of all the pages that link to it.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "To manage the vast Web, Google uses a/an _____________.",
+    "options": {
+      "a": "Page Index",
+      "b": "Inverted Index",
+      "c": "Converted index",
+      "d": "Web link"
+    },
+    "answer": "Inverted Index"
+  },
+  {
+    "question": "The ______________ data structure is used to arrange links in Percolator.",
+    "options": {
+      "a": "Linked list",
+      "b": "Tree",
+      "c": "Inverted list",
+      "d": "Hash table"
+    },
+    "answer": "Inverted list"
+  },
+  {
+    "question": "Which of the following systems guarantees ACID properties for transactions?",
+    "options": {
+      "a": "Amazon Dynamo",
+      "b": "Google Percolator",
+      "c": "Apache Cassandra",
+      "d": "Key-Value Store"
+    },
+    "answer": "Google Percolator"
+  },
+  {
+    "question": "Google’s distributed storage engine to design Percolator is __________.",
+    "options": {
+      "a": "Venus",
+      "b": "Bigtable",
+      "c": "GigaByte",
+      "d": "RocksDB"
+    },
+    "answer": "Bigtable"
+  },
+  {
+    "question": "Corona uses a/an _______________ based Overlay.",
+    "options": {
+      "a": "Chord",
+      "b": "Pastry",
+      "c": "tree-based",
+      "d": "star-based"
+    },
+    "answer": "Pastry"
+  },
+  {
+    "question": "Which of the following statements are correct regarding Corona?\n\nS1. The Corona resource allocation algorithm dedicates a group of nodes to monitor each channel.\nS2. The Corona use an optimization toolkit to calculate the way the polling tasks should be distributed.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is true"
+  },
+  {
+    "question": "Which of the following best describes the aim of Corona-Fast?",
+    "options": {
+      "a": "Minimize the number of servers and maximize the number of clients.",
+      "b": "Minimize the load on the servers and achieve the target update time.",
+      "c": "Minimize network latency and reduce the size of each channel.",
+      "d": "Reduce the number of channels and increase the number of nodes."
+    },
+    "answer": "Minimize the load on the servers and achieve the target update time."
+  },
+  {
+    "question": "Which of the following statements are correct regarding Corona?\n\nS1. Both Corona-Lite and Corona-Fast consider the rate of change of objects in the channel.\nS2. Corona-Fair takes the respective weaknesses of Corona-Lite and Corona-Fast into account.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "Cassandra uses a gossip system based on __________ to propagate membership information.",
+    "options": {
+      "a": "Topology-awareness",
+      "b": "Application-specificity",
+      "c": "Rumor mongering",
+      "d": "Anti-entropy"
+    },
+    "answer": "Anti-entropy"
+  },
+  {
+    "question": "In Cassandra’s read operation, which data structure is used to quickly determine that a set of files does not contain a particular key?",
+    "options": {
+      "a": "Inverted tree",
+      "b": "Bloom filter",
+      "c": "Hash table",
+      "d": "Skip list"
+    },
+    "answer": "Bloom filter"
+  },
+  {
+    "question": "Which of the following statements are correct regarding the journaling mechanism of Cassandra?\n\nS1. Cassandra uses a rolling commit log; after the old log has reached a certain size, it creates a new one.\nS2. Each commit log maintains a bit vector corresponding to disk dumps, but commit log entries cannot be deleted even after persistence.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is false"
+  },
+  {
+    "question": "Which of the following statements are correct regarding Haystack?\n\nS1. Haystack caches the metadata on the local disk.\nS2. Haystack is organized as a DHT.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "In Facebook’s Haystack Store, metadata is required to access a photo. Which of the following is NOT stored in the metadata?",
+    "options": {
+      "a": "Logical volume ID",
+      "b": "File offset",
+      "c": "Size of the photo",
+      "d": "Photo’s contents"
+    },
+    "answer": "Photo’s contents"
+  },
+  {
+    "question": "Which of the following statements are correct regarding Haystack?\n\nS1. Its usage pattern is “Written once, rarely modified, rarely deleted”.\nS2. It requires two disk operations per read.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is false"
+  },
+  {
+    "question": "Which of the following statements are correct regarding LinkedIn’s Voldemort system?\n\nS1. In LinkedIn’s Voldemort system, the build time increases linearly with an increase in the file size.\nS2. Several other sites such eHarmony and Nokia also use the Voldemort system.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is true"
+  },
+  {
+    "question": "In LinkedIn’s Voldemort system, which sequence is correct regarding a message that the driver program sends?",
+    "options": {
+      "a": "Trigger Build → Trigger Fetch →Trigger Swap",
+      "b": "Trigger Fetch → Trigger Build →Trigger Swap",
+      "c": "Trigger Fetch → Trigger Swap →Trigger Build",
+      "d": "Trigger Swap → Trigger Build →Trigger Fetch"
+    },
+    "answer": "Trigger Build → Trigger Fetch →Trigger Swap"
+  },
+  {
+    "question": "Which of the following statements are correct regarding the storage format of the Voldemort system?\n\nS1. The input data destined for a node is split into single chunk buckets, which is split into multiple chunk sets.\nS2. Each chunk set has a data file and an index file.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "Which of the following statements are correct regarding a Condor pool?\n\nS1. Every pool has multiple matchmakers.\nS2. Only agents can form a Condor pool.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is false"
+  },
+  {
+    "question": "Which of the following entities manages messages sent by agents and resources, and pairs agents with resources?",
+    "options": {
+      "a": "MatchMaker",
+      "b": "Resource",
+      "c": "Agent",
+      "d": "Sandbox"
+    },
+    "answer": "MatchMaker"
+  },
+  {
+    "question": "In Condor, the process of an agent reporting itself to multiple matchmakers and effectively joining multiple pools is known as ___________.",
+    "options": {
+      "a": "match flocking",
+      "b": "gateway flocking",
+      "c": "direct flocking",
+      "d": "resource flocking"
+    },
+    "answer": "direct flocking"
+  },
+  {
+    "question": "Which of the following statements are correct regarding Condor?\n\nS1. Condor provides support for checkpointing and I/O marshaling.\nS2. For secure communication, Condor uses a secure communication library called Cedar.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is true"
+  },
+  {
+    "question": "Which of the following statements are correct regarding Dryad’s system architecture?\n\nS1. Fault tolerance is not the centralized job manager’s role.\nS2. The centralized job manager monitors jobs and schedules processes.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "Which of the following statements are correct regarding the overall Dryad system?\n\nS1. A Dryad job is represented as a directed acyclic graph (DAG).\nS2. In this graph, each vertex is a data channel and each edge is a program.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is false"
+  },
+  {
+    "question": "After the job manager in the Dryad system terminates, DyadLINQ collates all the outputs and creates the __________ object.",
+    "options": {
+      "a": "node table",
+      "b": "DryadTable",
+      "c": "output table",
+      "d": "ToDrayadTable"
+    },
+    "answer": "DryadTable"
+  },
+  {
+    "question": "In basic ACID semantics of databases, ___________ means that operations either fully complete (commit) or fail in entirety.",
+    "options": {
+      "a": "Atomicity",
+      "b": "Consistency",
+      "c": "Isolated",
+      "d": "Durable"
+    },
+    "answer": "Atomicity"
+  },
+  {
+    "question": "Which of the following statements are correct regarding continuous consistency?\n\nS1. When reading a replica, we always get the accurate value and never encounter a stale value.\nS2. Different replicas of variable x are loosely synchronized and are not exactly identical.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "Which of the following statements are correct regarding Causal Consistency?\n\nS1. Causally related writes must be observed in the same order by all processes.\nS2. Writes without causal relationships must always be observed in the same order.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is false"
+  },
+  {
+    "question": "Which of the following statements are correct regarding Ethereum?\n\nS1. All machines (nodes) share a common world state, which is a shared state modified by transactions.\nS2. Every machine maintains a private machine state in addition to the world state.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is true"
+  },
+  {
+    "question": "Which of the following statements are correct regarding Ethereum?\n\nS1. There is only one function applied to the world state, which transfers money from account A to account B.\nS2. The built-in currency is Ether.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "Which of the following statements are correct regarding Ethereum?\n\nS1. Ethereum is a blockchain that belongs to the category of permissioned systems.\nS2. Ethereum uses a Merkle Patricia tree (MPT).",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "Consider the following statements about the Stellar consensus protocol:\n\nS1. All nodes need to participate in the consensus protocol.\nS2. A quorum contains at least one quorum slice of each of its members.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is false, S2 is true"
+  },
+  {
+    "question": "In the Stellar consensus protocol, ___________ is a decentralized agreement process, where each node chooses its own set of trusted nodes (quorum slices) to form a quorum.",
+    "options": {
+      "a": "Federated Byzantine Quorum System",
+      "b": "Ethereum system",
+      "c": "distributed system",
+      "d": "blockchain system"
+    },
+    "answer": "Federated Byzantine Quorum System"
+  },
+  {
+    "question": "Which of the following statements are correct regarding federated voting properties?\n\nS1. No duplication: Every correct node delivers at most one voted value.\nS2. Validity: If all nodes vote for a value a, they eventually deliver a different value a′.",
+    "options": {
+      "a": "S1 is true, S2 is true",
+      "b": "S1 is true, S2 is false",
+      "c": "S1 is false, S2 is true",
+      "d": "S1 is false, S2 is false"
+    },
+    "answer": "S1 is true, S2 is false"
+  },
+  {
+    "question": "Which of the following statements are incorrect regarding Byzantine Faults and Quorums?\nNodes can behave arbitrarily.\nNodes can behave maliciously.\nMalicious nodes cannot collaborate with each other.\nWith 3f+1 nodes, we can tolerate at most f Byzantine failures.",
+    "options": {
+      "a": "Nodes can behave arbitrarily.",
+      "b": "Nodes can behave maliciously.",
+      "c": "Malicious nodes cannot collaborate with each other.",
+      "d": "With 3f+1 nodes, we can tolerate at most f Byzantine failures."
+    },
+    "answer": "Malicious nodes cannot collaborate with each other."
+  }
+]
